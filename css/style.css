@@ -1,0 +1,18 @@
+body {
+    background-color: lightcyan;
+}
+
+div {
+    width: 80vw;
+    height: 80vh;
+    margin: 0 auto;
+    padding: 0;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+img {
+    margin: 0, auto;
+}
